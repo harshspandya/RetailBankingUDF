@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<style name="Theme.RetailBanking" parent="android:Theme.Material.Light.NoActionBar" />
+
+<style name="Theme.RetailBanking.Splash" parent="Theme.SplashScreen">
+    <item name="windowSplashScreenBackground">#0F3D5E</item>
+    <item name="windowSplashScreenAnimatedIcon">@drawable/ic_bank_logo</item>
+    <item name="postSplashScreenTheme">@style/Theme.RetailBanking</item>
+</style>
+</resources>
